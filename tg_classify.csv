@@ -1,0 +1,48 @@
+﻿id,addTime,deleteStatus,className,classNameEn,level,sequence,parentId
+1,2018/11/27,0,全局目录,,0,1,
+2,2018/11/27,0,中国,China,1,1,1
+13,2019/4/26,0,柬埔寨,Cambodia,1,1,1
+14,2019/4/26,0,越南,Vietnam,1,1,1
+16,2019/4/26,0,黑格尔Ⅰ型铜鼓,Heger Type Ⅰ,2,1,13
+17,2019/4/26,0,黑格尔Ⅲ型铜鼓,Heger Type Ⅲ,2,2,13
+19,2019/4/26,0,老挝,Laos,1,1,1
+20,2019/4/26,0,黑格尔Ⅰ型铜鼓,Bronze Drum Heger TypeⅠ,2,1,19
+21,2019/4/26,0,黑格尔Ⅱ型铜鼓,Bronze Drum Heger TypeⅡ,2,1,19
+22,2019/4/26,0,黑格尔Ⅲ型铜鼓,Bronze Drum Heger TypeⅢ,2,1,19
+23,2019/4/26,0,黑格尔Ⅳ型铜鼓, Bronze Drum Heger TypeⅣ,2,1,19
+24,2019/5/15,0,泰国,Thailand,1,1,1
+25,2019/5/15,0,缅甸,Myanmar,1,1,1
+27,2019/5/15,0,印度尼西亚,Indonesia,1,1,1
+28,2019/7/4,0,黑格尔Ⅰ型铜鼓,黑格尔Ⅰ型铜鼓,2,1,25
+29,2019/7/4,0,黑格尔Ⅲ型铜鼓,Heger III type,2,2,25
+30,2019/7/12,0,异形铜鼓,Unusual Bronze Drums,2,3,25
+31,2019/7/15,0,黑格尔Ⅰ型铜鼓,Heger Type Ⅰ Bronze Drums,2,1,24
+33,2019/7/17,0,黑格尔Ⅲ型铜鼓,Heger Type Ⅲ Bronze Drums,2,1,24
+37,2019/11/22,0,万家坝型,WanjiabaType,3,1,2
+39,2019/11/22,0,遵义型,ZhunyiType,3,40,2
+40,2019/11/22,0,麻江型,MajiangType,3,50,2
+41,2019/11/22,0,冷水冲型,LengshuichongType,3,30,2
+42,2019/11/22,0,北流型,BeiliuType,3,60,2
+43,2019/11/22,0,石寨山型,ShizaishanType,3,20,2
+44,2019/11/22,0,灵山型,LingshanType,3,70,2
+45,2019/11/22,0,西盟型,XimengType,3,80,2
+54,2020/7/6,0,异型,Unnormal,3,100,2
+56,2020/8/20,0,芒族铜鼓,Mang Type,3,120,2
+57,2020/8/28,0,饰件,Decoration,2,140,2
+58,2021/1/13,0,明器鼓,Mingqi Drum,2,130,2
+59,2021/1/14,0,纳伽拉I型,Nekara Type I,2,1,27
+60,2021/1/14,0,纳伽拉Ⅱ型,Nekara Type Ⅱ,2,1,27
+61,2021/1/14,0,纳伽拉III型,Nekara Type III,2,1,27
+62,2021/1/14,0,纳伽拉IV型,Nekara Type IV,2,1,27
+63,2021/1/14,0,纳伽拉V型,Nekara Type V,2,1,27
+64,2021/1/14,0,纳伽拉VI型,Nekara Type VI,2,1,27
+65,2021/1/14,0,纳伽拉VII型,Nekara Type VII,2,1,27
+66,2021/1/14,0,纳伽拉VIII型,Nekara Type VIII,2,1,27
+67,2021/1/14,0,纳伽拉IX型,Nekara Type IX,2,1,27
+68,2021/1/14,0,纳伽拉X型,Nekara Type X,2,1,27
+69,2021/1/18,0,黑格尔Ⅰ型,Heger TypeⅠ,2,1,14
+70,2021/1/18,0,黑格尔Ⅱ型,Heger Type Ⅱ,2,1,14
+71,2021/1/18,0,黑格尔Ⅲ型,Heger Type III,2,1,14
+72,2021/1/18,0,黑格尔Ⅳ型,Hegrt Type IV,2,1,14
+73,2021/1/18,0,小铜鼓（明器鼓）,Small bronze drum - Mingqi drum,2,1,14
+74,2021/1/18,0,异型,Unnormal,2,1,14
